@@ -13,9 +13,9 @@ While developing this predictor, I adapted an AI-generated template that was ori
 
 * **Data Troubleshooting & Synthetic Dataset Creation:** When attempting to load the Kaggle auto insurance input (`starter-car-insurance-claim-data`), the attached directory only contained notebook output files (`.html`, `.json`, and `.png`) rather than a raw `.csv` spreadsheet. To resolve this and keep the project clean, I removed the unusable Kaggle input along with the default file-lookup starter code, and replaced it with a custom 1,000-row synthetic auto insurance dataset generated in Python (`pandas`/`numpy`) modeled on realistic driver and vehicle attributes.
 
-* **Smart Feature Engineering:** Created two custom features - `is_young_driver`  (under age 25) and `mileage_accident_interaction` - and ran a Welch's T-Test ($p = 2.82 \times 10^{-4}$) confirming statistically significant cost differences across risk groups.
+* **Smart Feature Engineering:** Created two custom features - `is_young_driver`  (under age 25) and `mileage_accident_interaction` - and ran a Welch's T-Test ($p = 2.82 \times 10^{-4}$) confirming statistically significant cost differences between smoker and non-smoker groups.
 
-* **Behavioral Risk Discovery:** Feature importance analysis from the Random Forest model showed that my engineered `mileage_accident_interaction` feature was the #1 cost driver, followed by `age` at #2 and `past_accidents` at #3.
+* **Behavioral Risk Discovery:** Feature importance analysis from the Random Forest model showed that my engineered `mileage_accident_interaction` feature was the #1 split driver (acting as a strong combined proxy for accident history and mileage), followed by `age` at #2 and `past_accidents` at #3.
 
 * **Model Troubleshooting & Configuration:** After encountering import issues with an external model package, I built and compared two `scikit-learn` pipelines: a **Ridge Regularized Regression** model (`alpha=1.0`) and a **Random Forest Regressor** (`n_estimators=100`, `max_depth=10`). Ridge Regression achieved an **$R^2$ score of 0.96**, and the lowest error (**MAE: $97.24**, **RMSE: $128.58**) compared to Random Forest (**$R^2$: 0.94**, **MAE: $113.39**, **RMSE: $148.60**).
 
