@@ -4,7 +4,7 @@
 ## Project Overview & Business Problem
 Car insurance providers rely on accurate risk profiling to price policies fairly, pricing too high loses customers, while pricing too low leads to major claim losses.
 
-The objective of this project is to build an optimized machine learning pipeline in Python that predicts an individual's annual car insurance cost based on demographic, behavioral, and vehicle risk factors (such as age, driving history, annual mileage, and vehicle type).
+The objective of this project is to build an end-to-end machine learning pipeline in Python that predicts an individual's annual car insurance cost based on demographic, behavioral, and vehicle risk factors (such as age, smoking status, driving history, annual mileage, and vehicle type).
 
 ## Key Findings & Customizations
 While developing this predictor, I adapted an AI-generated template that was originally built for **health and life insurance** to focus strictly on auto insurance risk modeling:
@@ -17,7 +17,7 @@ While developing this predictor, I adapted an AI-generated template that was ori
 
 * **Behavioral Risk Discovery:** Feature importance analysis from the Random Forest model showed that my engineered `mileage_accident_interaction` feature was the #1 cost driver, followed by `age` at #2 and `past_accidents` at #3.
 
-* **Model Troubleshooting & Optimization:** After encountering import issues with an external model package, I built and compared two `scikit-learn` pipelines: a **Ridge Regularized Regression** model (`alpha=1.0`) and a **Random Forest Regressor** (`n_estimators=100`, `max_depth=10`). Ridge Regression achieved an **$R^2$ score of 0.96**, and the lowest error (**MAE: $97.24**, **RMSE: $128.58**) compared to Random Forest (**$R^2$: 0.94**, **MAE: $113.39**, **RMSE: $148.60**).
+* **Model Troubleshooting & Configuration:** After encountering import issues with an external model package, I built and compared two `scikit-learn` pipelines: a **Ridge Regularized Regression** model (`alpha=1.0`) and a **Random Forest Regressor** (`n_estimators=100`, `max_depth=10`). Ridge Regression achieved an **$R^2$ score of 0.96**, and the lowest error (**MAE: $97.24**, **RMSE: $128.58**) compared to Random Forest (**$R^2$: 0.94**, **MAE: $113.39**, **RMSE: $148.60**).
 
 ## Dataset
 * **Original Target Input:** `starter-car-insurance-claim-data` on [Kaggle](https://kaggle.com) - contained rendered notebook files without an accessible `.csv` data table, so it was removed from the notebook environment.
