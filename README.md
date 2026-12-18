@@ -41,7 +41,7 @@ While developing this predictor, I adapted an AI-generated template that was ori
 ## Acknowledgments & Tools
 * **Enviroment:** Built and executed in a Kaggle Jupyter using Python (`pandas`, `numpy`, `scipy`, `scikit-learn`, `seaborn`, `matplotlib`).
 
-* **Development Note:** AI assistance was used to generate the initial heath-insurance template, the sythetic auto insurance dataset (after removing the unusable Kaggle input), and model implementation workarounds after package import errors. **Because I am a 10th-grade student still learning Python and machine learning, I also used AI to walk me through the code while I adapted the project focus to car insurance, ran the notebook in Kaggle, and reviewed the results**
+* **Development Note:** AI assistance was used to generate the initial heath-insurance template, the sythetic auto insurance dataset (after removing the unusable Kaggle input), and model implementation workarounds after package import errors. **Because I am a 10th-grade student still learning Python and machine learning, I also used AI to walk me through the code while I adapted the project focus to car insurance, ran the notebook in Kaggle, and reviewed the results.**
 
 
 
