@@ -9,7 +9,7 @@ The objective of this project is to build an optimized machine learning pipeline
 ## Key Findings & Customizations
 While developing this predictor, I adapted an AI-generated template that was originally built for **health and life insurance** to focus strictly on auto insurance risk modeling:
 
-* **Domain Refactoring & Feature Removal:** Because the original starter model was designed for health insurance, I removed health-specific metricts like BMI, medeical history, and life expectancy, retained `smoker` status as a general lifestyle risk proxy, introduced auto-specific features (`annual_mileage`, `past_accidents`, `vehicle_type`, and a young-driver age risk curve) so the model strictly evaluated factors relevant to car coverage.
+* **Domain Refactoring & Feature Removal:** Because the original starter model was designed for health insurance, I removed health-specific metrics like BMI, medical history, and life expectancy, retained `smoker` status as a general lifestyle risk proxy, introduced auto-specific features (`annual_mileage`, `past_accidents`, `vehicle_type`, and a young-driver age risk curve) so the model strictly evaluated factors relevant to car coverage.
 
 * **Data Troubleshooting & Synthetic Dataset Creation:** When attempting to load the Kaggle auto insurance input (`starter-car-insurance-claim-data`), the attached directory only contained notebook output files (`.html`, `.json`, and `.png`) rather than a raw `.csv` spreadsheet. To resolve this and keep the project clean, I removed the unusable Kaggle input along with the default file-lookup starter code, and replaced it with a custom 1,000-row synthetic auto insurance dataset generated in Python (`pandas`/`numpy`) modeled on realistic driver and vehicle attributes.
 
